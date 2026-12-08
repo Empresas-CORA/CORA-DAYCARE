@@ -26,5 +26,6 @@ Para escribir una entrada, se copia [`_plantilla.md`](_plantilla.md) y se llena.
 | [003](2026-11-26_003.md) | 26 de noviembre de 2026 | Análisis | Requerimientos v0.2: recogida con QR de un solo uso, sensores del brazalete y funcionamiento sin internet. | D-50 a D-52 |
 | [004](2026-11-26_004.md) | 26 de noviembre de 2026 | Análisis | Presentación de Integradora III; el líder del equipo es CEO; se descartan cámaras y gafetes de la práctica de red. | D-53, D-54 |
 | [005](2026-12-07_005.md) | 7 de diciembre de 2026 | Diseño | Stack tecnológico, modelo de datos documental preparado para la IA y revisión de la ubicación del brazalete. | D-55, D-56 |
+| [006](2026-12-08_006.md) | 8 de diciembre de 2026 | Diseño | Revisión de la presentación en inglés y del informe de conflictos. | — |
 
 Las sesiones del 15 de octubre al 3 de noviembre de 2026 están resumidas en el registro de decisiones del documento de Identidad (D-01 a D-44).
