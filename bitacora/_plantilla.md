@@ -36,6 +36,16 @@ Una o dos frases.
 
 - Commits, documentos o tareas relacionadas.
 
+## Para el registro de implementación
+
+Llenar solo si la sesión toca políticas, procedimientos o controles de seguridad.
+
+| Campo | Valor |
+| :-- | :-- |
+| Controles tocados (BIT) | BIT-AAAA-NNN, o «Ninguno» |
+| Evidencias nuevas (EV) | EV-AAAA-NNN, o «Ninguna» |
+| No conformidades abiertas (NC) | NC-AAAA-NNN, o «Ninguna» |
+
 ## Siguiente paso
 
 Una frase con lo que sigue.

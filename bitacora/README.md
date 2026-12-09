@@ -10,6 +10,20 @@ La bitácora registra las sesiones de trabajo relevantes de CORA DAYCARE. Sirve 
 
 Para escribir una entrada, se copia [`_plantilla.md`](_plantilla.md) y se llena.
 
+## Registro de implementación (formato ISO/IEC 27001)
+
+[`registro-de-implementacion.md`](registro-de-implementacion.md) integra todas las entradas con el formato de la bitácora de Seguridad informática: registro de políticas, procedimientos y controles (BIT), indicadores (KPI), no conformidades (NC), sesiones (SES), decisiones, pendientes y evidencias (EV). Las entradas siguen siendo la fuente de verdad; el registro las resume y se actualiza en el mismo commit que una entrada nueva.
+
+Identificadores que usa el registro:
+
+| Tipo | Formato | Ejemplo |
+| :-- | :-- | :-- |
+| Registro de implementación | BIT-AAAA-NNN | BIT-2026-011 |
+| Evidencia | EV-AAAA-NNN | EV-2026-007 |
+| No conformidad | NC-AAAA-NNN | NC-2026-001 |
+| Sesión | SES-AAAA-NNN (igual al número de la entrada) | SES-2026-005 |
+| Decisión y pendiente | D-NN y P-NN | D-55, P-34 |
+
 ## Reglas
 
 - Una entrada por sesión relevante, no por cada cambio pequeño.
@@ -27,5 +41,6 @@ Para escribir una entrada, se copia [`_plantilla.md`](_plantilla.md) y se llena.
 | [004](2026-11-26_004.md) | 26 de noviembre de 2026 | Análisis | Presentación de Integradora III; el líder del equipo es CEO; se descartan cámaras y gafetes de la práctica de red. | D-53, D-54 |
 | [005](2026-12-07_005.md) | 7 de diciembre de 2026 | Diseño | Stack tecnológico, modelo de datos documental preparado para la IA y revisión de la ubicación del brazalete. | D-55, D-56 |
 | [006](2026-12-08_006.md) | 8 de diciembre de 2026 | Diseño | Revisión de la presentación en inglés y del informe de conflictos. | — |
+| [007](2026-12-09_007.md) | 9 de diciembre de 2026 | Diseño | Diseño de las interfaces web y móvil con prototipo navegable; integración de la bitácora con el formato de Seguridad informática. | — |
 
 Las sesiones del 15 de octubre al 3 de noviembre de 2026 están resumidas en el registro de decisiones del documento de Identidad (D-01 a D-44).
