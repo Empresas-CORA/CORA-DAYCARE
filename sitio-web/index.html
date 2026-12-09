@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F6F8FD">
+<title>CORA DAYCARE · Demostración del sitio web</title>
+<script>(function(){try{var t=localStorage.getItem("cora.tema");if(!t)t=matchMedia("(prefers-color-scheme:dark)").matches?"oscuro":"claro";document.documentElement.setAttribute("data-tema",t)}catch(e){}})()</script>
+<link rel="stylesheet" href="compartido/estilos.css"></head>
+<body>
+<main class="portada"><div class="p-in">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+    <div class="lat-marca" style="padding:0"><svg class="marca-sv" viewBox="0 0 40 40" aria-hidden="true"><circle class="r1" cx="20" cy="20" r="18" fill="none" stroke-width="1.4"/><circle class="r2" cx="20" cy="20" r="13" fill="none" stroke-width="4"/><circle class="r1" cx="20" cy="20" r="8" fill="none" stroke-width="1.4"/><circle cx="35" cy="20" r="2.6" style="fill:var(--anillo)"/></svg><div><b>CORA</b><small>DAYCARE</small></div></div>
+    <button class="ib" id="tema" aria-label="Cambiar entre tema claro y oscuro"><svg class="ic lun" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic sol" viewBox="0 0 24 24"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></button>
+  </div>
+  <h1>Cuidado que se ve, evidencia que se protege.</h1>
+  <p>Demostración del sitio web de CORA DAYCARE. Es solo diseño: no hay servidor ni base de datos, los datos son ficticios y todo funciona en tu navegador. Elige qué parte quieres ver.</p>
+  <div class="portales">
+    <a class="portal" href="familias/index.html">
+      <span class="gi"><svg class="ic" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+      <h2>Portal de familias</h2><p>Lo que ven los padres, madres, tutores y personas autorizadas.</p>
+      <ul><li>Monitoreo del brazalete y alertas</li><li>Recogida con código de un solo uso</li><li>Menú, calendario e incidentes</li><li>Solicitud de datos y privacidad</li></ul>
+    </a>
+    <a class="portal" href="administracion/index.html">
+      <span class="gi"><svg class="ic" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></svg></span>
+      <h2>Portal de administración</h2><p>Lo que ven la dirección, el personal de sala y la plataforma CORA.</p>
+      <ul><li>Panel, niños, vínculos y asistencia</li><li>Escáner de recogida, ingreso y egreso</li><li>Doble aprobación de evidencia</li><li>Auditoría, retención y brazaletes</li></ul>
+    </a>
+  </div>
+</div></main>
+<script>document.getElementById("tema").addEventListener("click",function(){var t=document.documentElement.getAttribute("data-tema")==="oscuro"?"claro":"oscuro";document.documentElement.setAttribute("data-tema",t);try{localStorage.setItem("cora.tema",t)}catch(e){}});</script>
+</body></html>
